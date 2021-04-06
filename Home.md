@@ -1,7 +1,7 @@
 # Welcome to The Garden wiki!
 Here you will find everything you need to know about this strange dimension!
 
-### How to enter
+## How to enter
 To enter this land, first, you need to craft yourself some Mulch Blocks.
 Simply surround coarse dirt in sticks as seen here:
 ![How to craft Mulch Blocks](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/craft%20mulch.png)
@@ -123,6 +123,14 @@ If you've somehow trapped yourself in this place, don't fret! There are ways to 
 
 6. Light a fire atop the Cracked Obsidian and wait for it to break.
 7. After it breaks, the block will drop 0-2 Charged Obsidian Shards. Now you can escape!
+
+## Cross Mod Compatability
+What mods does The Garden support?
+### Immersive Portals
+
+![The Garden Immersive Portals Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_17.10.52.png)
+
+![The Garden Immersive Portals Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_17.12.21.png)
 
 # Conclusion
 That's about everything you may not realize when you start out! Everything else you must find yourself. The secrets. The lore. The biomes you'll just have to experience yourself!!
