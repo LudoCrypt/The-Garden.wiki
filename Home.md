@@ -138,6 +138,12 @@ This mod supports [ConnectedTexturesMod for Fabric](https://www.curseforge.com/m
 
 ![Ivory marrow CTM](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/CTM%20SUPPORT.png)
 
+### Vistas
+This mod supports Vistas!
+A main portion of this mod is its music, so having Vistas installed (in by default!) You get to hear the beautiful Menu Music!
+
+![Vistas Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_18.50.09.png)
+
 # Conclusion
 That's about everything you may not realize when you start out! Everything else you must find yourself. The secrets. The lore. The biomes you'll just have to experience yourself!!
 
