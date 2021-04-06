@@ -126,11 +126,17 @@ If you've somehow trapped yourself in this place, don't fret! There are ways to 
 
 ## Cross Mod Compatability
 What mods does The Garden support?
-### Immersive Portals
+### (Immersive Portals)[https://www.curseforge.com/minecraft/mc-mods/immersive-portals-mod]
+This mod has Immersive Portals Support
 
 ![The Garden Immersive Portals Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_17.10.52.png)
 
 ![The Garden Immersive Portals Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_17.12.21.png)
+
+### ConnectedTexturesMod for Fabric
+This mod supports [ConnectedTexturesMod for Fabric](https://www.curseforge.com/minecraft/mc-mods/ctm-fabric)
+
+![Ivory marrow CTM](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/CTM%20SUPPORT.png)
 
 # Conclusion
 That's about everything you may not realize when you start out! Everything else you must find yourself. The secrets. The lore. The biomes you'll just have to experience yourself!!
