@@ -127,7 +127,7 @@ If you've somehow trapped yourself in this place, don't fret! There are ways to 
 ## Cross Mod Compatability
 What mods does The Garden support?
 ### Immersive Portals
-This mod has (Immersive Portals)[https://www.curseforge.com/minecraft/mc-mods/immersive-portals-mod] Support
+This mod has [Immersive Portals](https://www.curseforge.com/minecraft/mc-mods/immersive-portals-mod) Support
 
 ![The Garden Immersive Portals Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_17.10.52.png)
 
@@ -139,7 +139,7 @@ This mod supports [ConnectedTexturesMod for Fabric](https://www.curseforge.com/m
 ![Ivory marrow CTM](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/CTM%20SUPPORT.png)
 
 ### Vistas
-This mod supports Vistas!
+This mod supports [Vistas!](https://www.curseforge.com/minecraft/mc-mods/vistas)
 A main portion of this mod is its music, so having Vistas installed (in by default!) You get to hear the beautiful Menu Music!
 
 ![Vistas Support Image](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/2021-04-06_18.50.09.png)
