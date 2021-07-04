@@ -27,7 +27,7 @@ Craft a Charged Obsidian Shard with a blaze rod as shown here:
 Now that you've got both your Charged Obsidian Shard and your portal all complete, its ready to open the rift.
 Simply right click on the centre of your mulch portal and watch as it opens right in front of your eyes. (I am aware of the green outline.)
 
-![Opening Mulch Portal Video](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/Opne%20Mulch%20Portal.gif)
+![Opening Mulch Portal Video](https://raw.githubusercontent.com/LudoCrypt/LudoCrypts-Haven/master/Opne_Mulch_Portal.gif)
 
 ## The Dimensions
 Now that you're in, what is there to see? Well, there's lots of new Decoration and Building blocks. Plenty of beautiful liminal scenery.
